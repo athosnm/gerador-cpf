@@ -17,13 +17,13 @@ Clone o repositório:
 
 ```bash
 git clone https://github.com/athosnm/gerador-cpf.git
-cd gerador-cpf-python
+cd gerador-cpf
 ```
 
 Execute o script:
 
 ```bash
-python gerado_cpf.py
+python gerador_cpf.py
 ```
 
 Exemplo de saída:
